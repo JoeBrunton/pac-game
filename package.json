@@ -1,0 +1,18 @@
+{
+  "name": "dslyte",
+  "version": "1.0.0",
+  "description": "",
+  "license": "ISC",
+  "author": "Joelle Brunton",
+  "type": "module",
+  "scripts": {
+    "start": "parcel index.html",
+    "build": "parcel build index.html --public-url ./"
+  },
+  "dependencies": {
+    "phaser": "^3.90.0"
+  },
+  "devDependencies": {
+    "parcel": "^2.9.3"
+  }
+}
